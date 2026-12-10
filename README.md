@@ -1,4 +1,4 @@
-# The Decision Muscle API
+# The Self Leadership OS API
 
 ## System Objective
 
